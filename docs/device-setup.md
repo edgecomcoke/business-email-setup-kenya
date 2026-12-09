@@ -40,9 +40,15 @@ SMTP:      465  (SSL/TLS)  — or 587 (STARTTLS)
 4. Outgoing: `mail.yourbusiness.co.ke`, `465`, SSL/TLS.
 5. Enter password → **Connect**.
 
-## 🔁 Read business mail inside your existing Gmail (desktop)
+## 🔁 Use your business mailbox after Gmail’s January 2027 change
 
-Gmail → ⚙️ **See all settings → Accounts and Import → Add a mail account** → POP3/IMAP details above. Then **Send mail as** → add your business address using SMTP `465` SSL.
+Starting January 2027, [Google is removing external POP fetching and third-party “Send as”](https://support.google.com/mail/answer/17101213) from Gmail. Messages already imported stay in your Gmail account. You can keep your business email address and hosting.
+
+- **In a browser:** Sign in to your email provider’s webmail with your business address.
+- **On a computer:** Add the business mailbox as a separate account in Outlook or another mail app. Use your provider’s secure IMAP settings to receive mail and SMTP settings to send it. If your mailbox uses cPanel, find the settings under [Email Accounts → Connect Devices](https://docs.cpanel.net/cpanel/email/set-up-mail-client/).
+- **On a phone:** Follow the Android Gmail app steps above to add the business mailbox as a separate account, or use the iPhone/iPad Mail steps.
+
+Forwarding can still bring incoming copies into Gmail, but it won’t let you reply from your business address in Gmail on the web. Before switching, send a test message to your business address and reply from the new app or webmail. Check that the recipient sees your business address in the From field.
 
 ---
 
